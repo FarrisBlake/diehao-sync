@@ -1,1 +1,0 @@
-# diehao-sync
